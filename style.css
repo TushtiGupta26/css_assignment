@@ -1,0 +1,19 @@
+div{
+    height:300px;
+    width: 550px;
+    background-color:white;
+    padding: 5px;
+    margin: 10px 200px;
+    border: 1px solid black;
+}
+
+.tg{
+    height: 100px;
+    width: 350px;
+    background-color:yellow;
+    text-align: center;
+    align-content: center;
+    padding: 1px;
+    margin: 5px 100px;
+    border: 30px solid blue;
+}
